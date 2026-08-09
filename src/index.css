@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  /* CHARIS Burgundy / Wine Tones */
+  --color-charis-wine: #3D0C1A;
+  --color-charis-wine-dark: #260710;
+  --color-charis-wine-light: #581427;
+
+  /* CHARIS Gold Accent Tones */
+  --color-charis-gold: #D4AF37;
+  --color-charis-gold-light: #E6CA65;
+  --color-charis-gold-dark: #AA8820;
+
+  /* CHARIS Cream / Canvas Tones */
+  --color-charis-cream: #FDFBF7;
+  --color-charis-cream-card: #FAF6EF;
+  --color-charis-cream-dark: #EFE8DC;
+    /* CHARIS Normal /plain  */
+    --color-charis-plain: #FFFFFF;
+    --color-charis-plain-dark: #F2F2F2;
+    --color-charis-plain-light: #F8F8F8;
+    --color-charis-plain-lighter: #FAFAFA;
+  /* Font Families */
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-charis-cream);
+    color: var(--color-charis-wine-dark);
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    color: var(--color-charis-wine);
+  }
+}
