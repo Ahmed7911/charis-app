@@ -1,3 +1,21 @@
 {
-	"siteId": "55bea6d6-65f4-41b9-91b2-71fe735d0f05"
+	"siteId": "55bea6d6-65f4-41b9-91b2-71fe735d0f05",
+	"geolocation": {
+		"data": {
+			"city": "Columbus",
+			"country": {
+				"code": "US",
+				"name": "United States"
+			},
+			"subdivision": {
+				"code": "OH",
+				"name": "Ohio"
+			},
+			"timezone": "America/New_York",
+			"latitude": 39.9587,
+			"longitude": -82.9987,
+			"postalCode": "43215"
+		},
+		"timestamp": 1786376383390
+	}
 }
